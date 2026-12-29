@@ -3,7 +3,7 @@
 - **Status:** **Exploratory descriptive pattern across four reused ocean catalogues** (Stage 2; all four catalogues met `p < 0.01` & `U >= 6` with consistent sign on reused data; zero listener or next-move claim)
 - **PR:** [#4130](https://github.com/DenisSergeevitch/whales2human/pull/4130)
 - **Frozen plan:** [`experiments/cross-ocean-coda-edge-vs-interior-ratio/plan.md`](../../experiments/cross-ocean-coda-edge-vs-interior-ratio/plan.md) (committed in `afc460492` before scoring)
-- **Scorer & stdlib verifier:** [`score.py`](../../experiments/cross-ocean-coda-edge-vs-interior-ratio/score.py) · [`check.py`](../../experiments/cross-ocean-coda-edge-vs-interior-ratio/check.py) (`CHECK_PASS max_diff=3.469e-18`)
+- **Scorer & stdlib verifier:** [`score.py`](../../experiments/cross-ocean-coda-edge-vs-interior-ratio/score.py) · [`check.py`](../../experiments/cross-ocean-coda-edge-vs-interior-ratio/check.py) (`CHECK_PASS max_diff=0.000e+00`)
 - **Datasets & earlier looks:** Reuses `S02` (Pacific, Hersh et al. 2022), `S782M` (Mediterranean `clean`, excluding 33 `T-3340` duplicate `codanum`s, Hersh et al. 2026), `S01` (Dominica, Sharma et al. 2024), and `S03` (2023 Galápagos, Beguš 2026). Earlier looks: W01, W04, T-2631, T-3340, T-4080–T-4084.
 
 ## Plain-language summary
